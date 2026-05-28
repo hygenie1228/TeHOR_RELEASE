@@ -1,0 +1,19 @@
+[submodule "thirdparties/diff-gaussian-rasterization"]
+	path = thirdparties/diff-gaussian-rasterization
+	url = https://github.com/ashawkey/diff-gaussian-rasterization.git
+
+[submodule "thirdparties/LHM"]
+	path = thirdparties/LHM
+	url = https://github.com/aigc3d/LHM.git
+
+[submodule "thirdparties/SmartEraser"]
+	path = thirdparties/SmartEraser
+	url = https://github.com/longtaojiang/SmartEraser.git
+
+[submodule "thirdparties/TRELLIS"]
+	path = thirdparties/TRELLIS
+	url = https://github.com/microsoft/TRELLIS.git
+
+[submodule "thirdparties/multiperson"]
+	path = thirdparties/multiperson
+	url = https://github.com/JiangWenPL/multiperson.git

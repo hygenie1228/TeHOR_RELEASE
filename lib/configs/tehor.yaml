@@ -1,0 +1,59 @@
+train:
+  max_step: 200
+  init_train_step: 50
+
+  batch_size: 1
+  lambda_recon: {'hoi': 1.0, 'human': 1.0, 'object': 1.0}
+  lambda_sil: {'hoi': 1.0, 'human': 1.0, 'object': 1.0}
+  lambda_sds: 1.0
+  lambda_contact: 10.0
+  lambda_collision: 1.0
+
+data:
+  width: 512
+  height: 512
+  test_width: 800
+  test_height: 800
+
+  fovy_range: [50, 80]
+  radius_range: [1.0, 2.5]
+  theta_range: [80, 100]
+  phi_range: [-70, 70]
+  height_range: [-0.2, 0.2]
+
+  angle_front: 60
+  angle_overhead: 30
+  phi_diff: 30
+  tilt: 0
+
+  upperbody_mode: False
+  upper_sample_ratio: 0.0
+  upper_radius_range: [0.7, 1.5]
+  upper_theta_range: [80, 100]
+  upper_phi_range: [-70, 70]
+  upper_height_range: [-0.1, 0.1]
+  spine_position: [0.0, 0.0, 0.0]
+
+
+gaussian:
+  hum_betas_lr: 1e-3
+  hum_root_lr: 1e-3
+  hum_body_lr: 1e-3
+  hum_hands_lr: 1e-3
+
+  obj_rot_lr: 0.01
+  obj_trans_lr: 0.01
+  obj_scale_lr: 0.005
+
+
+guidance:
+  sd_version: "2.1"
+  sd_local_path: "data/stable-diffusion-2-1"
+  step_range: [0.02, 0.25]
+  guidance_scale: 15.0
+
+  use_view_prompt: True
+  prompt: ""
+  contact_prompt: ""
+  extra_prompt: "physically plausible"
+  negative_prompt: ""
